@@ -1,0 +1,52 @@
+body{
+    background-image: url('../../03_Assets/Images/bg3.png');
+      background-size: cover;
+          margin: 100px;
+}
+.img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     
+}
+.img img{
+  height: auto;
+  width: 350px;
+}
+.info h1{
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+   background-color: black;
+   opacity: 0.8 ;
+   border-radius: 2em;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.btn button{
+        background-color: #E75480;
+        border: none;
+        border-radius: 20px;
+        font-size: 28px;
+        cursor: pointer;
+        transition: background-color 0.2s ease, transform 0.1s ease;
+        padding: 10px 28px;      /* a bit wider for better click area */
+        min-width: 90px;   
+
+}
+  .btn button:hover {
+            background-color: #db2777;
+            transform: translateY(-1px);
+        }
+.btn button a{
+    padding: 20px;
+    text-decoration:none;
+    color: white;
+}
